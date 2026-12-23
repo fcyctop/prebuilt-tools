@@ -9,8 +9,8 @@ TOTP code generator for GitHub 2FA.
 | Platform | File | Size |
 | :--- | :--- | :--- |
 | macOS (arm64) | [totp_gui-0.1.0-macos-arm64.dmg](totp_gui-0.1.0-macos-arm64.dmg) | 3.0 MB |
+| Linux (x86_64) | [totp_gui-0.1.0-linux-x86_64.tar.gz](totp_gui-0.1.0-linux-x86_64.tar.gz) | 2.9 MB |
 | Windows (x64) | TBD | — |
-| Linux (x86_64) | TBD | — |
 
 ## Usage
 
@@ -33,3 +33,4 @@ The code auto-refreshes every 30 seconds; a countdown bar shows remaining time. 
 
 ```text
 c41011030853f58ac706e226e18269b6b346bec594a20e5373108c4cd681e9a3  totp_gui-0.1.0-macos-arm64.dmg
+421d8ae06059b8f4e89832f40874cbf524877d017a675ed0279fee1f6052d62f  totp_gui-0.1.0-linux-x86_64.tar.gz
